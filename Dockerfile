@@ -22,7 +22,7 @@ ENV ANALYTICAL_PLATFORM_DIRECTORY="/opt/analytical-platform" \
     CUDA_VERSION="13.5.0" \
     DEBIAN_FRONTEND="noninteractive" \
     DOTNET_ICU_PACKAGE="libicu74" \
-    DOTNET_ICU_VERSION="74.2-1ubuntu3.1" \
+    DOTNET_ICU_VERSION="74.2-1ubuntu3.2" \
     DOTNET_ROOT="/usr/lib/dotnet" \
     DOTNET_SDK_SHA512="577d0eb17fec33d029104c5c63a1ab0accc3e28776274abef2218dbac5af18d2109b5406d26b31d76f5c245215e3ba0926a94c20246c672c41847c9e1eb1dc50" \
     DOTNET_SDK_VERSION="10.0.404" \
@@ -80,7 +80,7 @@ apt-get update --yes
 
 apt-get install --yes \
   "apt-transport-https=2.8.4ubuntu0.1" \
-  "ca-certificates=20260816ubuntu0.24.04.2" \
+  "ca-certificates=20261130ubuntu0.24.04.1" \
   "curl=8.5.0-2ubuntu10.16" \
   "git=1:2.43.0-1ubuntu7.4" \
   "ffmpeg=7:6.1.1-3ubuntu5" \
@@ -308,8 +308,8 @@ apt-get install --yes \
   "libxml2-dev=2.9.14+dfsg-1.3ubuntu3.10" \
   "libgit2-1.7=1.7.2+ds-1ubuntu3.3" \
   "libgit2-dev=1.7.2+ds-1ubuntu3.3" \
-  "libexpat1=2.6.1-2ubuntu0.7" \
-  "libexpat1-dev=2.6.1-2ubuntu0.7" \
+  "libexpat1=2.6.1-2ubuntu0.8" \
+  "libexpat1-dev=2.6.1-2ubuntu0.8" \
   "pandoc=3.1.3+ds-2"
 
 apt-get clean --yes
