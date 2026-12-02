@@ -52,6 +52,7 @@ ENV ANALYTICAL_PLATFORM_DIRECTORY="/opt/analytical-platform" \
     PATH="/usr/local/nvidia/bin:/usr/local/cuda/bin:/opt/conda/bin:/home/analyticalplatform/.local/bin:/opt/mssql-tools18/bin:${PATH}" \
     PIP_BREAK_SYSTEM_PACKAGES="1" \
     R_VERSION="4.6.2-2.2404.0" \
+    SEMVER_VERSION="3.1.3" \
     UV_VERSION="0.13.10"
 
 SHELL ["/bin/bash", "-e", "-u", "-o", "pipefail", "-c"]
@@ -189,11 +190,12 @@ echo "${MINICONDA_SHA256} miniconda.sh" | sha256sum --check
 bash miniconda.sh -b -p /opt/conda
 
 # Patch packages bundled with Miniconda
-# certifi: GHSA-6q48-6c7w-9gw2, brotlicffi: GHSA-9v8h-qqgm-4m35, msgpack: GHSA-j586-36cw-2gc2
+# certifi: GHSA-6q48-6c7w-9gw2, brotlicffi: GHSA-9v8h-qqgm-4m35, msgpack: GHSA-j586-36cw-2gc2, semver: GHSA-3qgw-g8j9-rcg4
 /opt/conda/bin/pip install --no-cache-dir --upgrade \
   "certifi==${CERTIFI_VERSION}" \
   "brotlicffi==${BROTLICFFI_VERSION}" \
-  "msgpack==${MSGPACK_VERSION}"
+  "msgpack==${MSGPACK_VERSION}" \
+  "semver==${SEMVER_VERSION}"
 
 
 # Remove the conda package cache, which still holds the unpatched certifi
