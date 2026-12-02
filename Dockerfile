@@ -82,10 +82,10 @@ apt-get install --yes \
   "apt-transport-https=2.8.4ubuntu0.1" \
   "ca-certificates=20261130ubuntu0.24.04.1" \
   "curl=8.5.0-2ubuntu10.16" \
-  "git=1:2.43.0-1ubuntu7.4" \
+  "git=1:2.43.0-1ubuntu7.5" \
   "ffmpeg=7:6.1.1-3ubuntu5" \
   "gzip=1.12-1ubuntu3.2" \
-  "jq=1.7.1-3ubuntu0.24.04.2" \
+  "jq=1.7.1-3ubuntu0.24.04.3" \
   "mandoc=1.14.6-1" \
   "less=590-2ubuntu2.1" \
   "libc-bin=2.39-0ubuntu8.12" \
@@ -97,7 +97,7 @@ apt-get install --yes \
   "libcurl3t64-gnutls=8.5.0-2ubuntu10.16" \
   "libcurl4-openssl-dev=8.5.0-2ubuntu10.16" \
   "libpcre2-8-0=10.42-4ubuntu2.2" \
-  "python3.12=3.12.3-1ubuntu0.17" \
+  "python3.12=3.12.3-1ubuntu0.18" \
   "python3-pip=24.0+dfsg-1ubuntu1.3" \
   "vim=2:9.1.0016-1ubuntu7.20" \
   "unixodbc=2.3.12-1ubuntu0.24.04.1" \
