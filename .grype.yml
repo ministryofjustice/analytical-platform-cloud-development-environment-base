@@ -207,3 +207,6 @@ ignore:
       Python 3.14.10 bundled with AWS CLI v2 2.42.4 (latest release). It only
       applies to OpenSSL in FIPS mode, which this image doesn't use. Remove
       when AWS CLI ships Python >= 3.14.11.
+  # tar 7.5.22 (fixed in 8.0.0) - High
+  - vulnerability: GHSA-25mm-r35j-6hgm
+    reason: "Bundled in Actions Runner externals/node24 npm - not user-installable"

@@ -52,6 +52,7 @@ ENV ANALYTICAL_PLATFORM_DIRECTORY="/opt/analytical-platform" \
     PATH="/usr/local/nvidia/bin:/usr/local/cuda/bin:/opt/conda/bin:/home/analyticalplatform/.local/bin:/opt/mssql-tools18/bin:${PATH}" \
     PIP_BREAK_SYSTEM_PACKAGES="1" \
     R_VERSION="4.6.2-2.2404.0" \
+    SEMVER_VERSION="3.1.3" \
     UV_VERSION="0.13.10"
 
 SHELL ["/bin/bash", "-e", "-u", "-o", "pipefail", "-c"]
@@ -82,10 +83,10 @@ apt-get install --yes \
   "apt-transport-https=2.8.4ubuntu0.1" \
   "ca-certificates=20261130ubuntu0.24.04.1" \
   "curl=8.5.0-2ubuntu10.16" \
-  "git=1:2.43.0-1ubuntu7.4" \
+  "git=1:2.43.0-1ubuntu7.5" \
   "ffmpeg=7:6.1.1-3ubuntu5" \
   "gzip=1.12-1ubuntu3.2" \
-  "jq=1.7.1-3ubuntu0.24.04.2" \
+  "jq=1.7.1-3ubuntu0.24.04.3" \
   "mandoc=1.14.6-1" \
   "less=590-2ubuntu2.1" \
   "libc-bin=2.39-0ubuntu8.12" \
@@ -97,7 +98,7 @@ apt-get install --yes \
   "libcurl3t64-gnutls=8.5.0-2ubuntu10.16" \
   "libcurl4-openssl-dev=8.5.0-2ubuntu10.16" \
   "libpcre2-8-0=10.42-4ubuntu2.2" \
-  "python3.12=3.12.3-1ubuntu0.17" \
+  "python3.12=3.12.3-1ubuntu0.18" \
   "python3-pip=24.0+dfsg-1ubuntu1.3" \
   "vim=2:9.1.0016-1ubuntu7.20" \
   "unixodbc=2.3.12-1ubuntu0.24.04.1" \
@@ -189,11 +190,12 @@ echo "${MINICONDA_SHA256} miniconda.sh" | sha256sum --check
 bash miniconda.sh -b -p /opt/conda
 
 # Patch packages bundled with Miniconda
-# certifi: GHSA-6q48-6c7w-9gw2, brotlicffi: GHSA-9v8h-qqgm-4m35, msgpack: GHSA-j586-36cw-2gc2
+# certifi: GHSA-6q48-6c7w-9gw2, brotlicffi: GHSA-9v8h-qqgm-4m35, msgpack: GHSA-j586-36cw-2gc2, semver: GHSA-3qgw-g8j9-rcg4
 /opt/conda/bin/pip install --no-cache-dir --upgrade \
   "certifi==${CERTIFI_VERSION}" \
   "brotlicffi==${BROTLICFFI_VERSION}" \
-  "msgpack==${MSGPACK_VERSION}"
+  "msgpack==${MSGPACK_VERSION}" \
+  "semver==${SEMVER_VERSION}"
 
 
 # Remove the conda package cache, which still holds the unpatched certifi
@@ -303,7 +305,7 @@ apt-get install --yes \
   "libfontconfig1-dev=2.15.0-1.1ubuntu2" \
   "libfreetype-dev=2.13.2+dfsg-1ubuntu0.2" \
   "libglpk-dev=5.0-1build2" \
-  "libssl-dev=3.0.13-0ubuntu3.16" \
+  "libssl-dev=3.0.13-0ubuntu3.17" \
   "libx11-dev=2:1.8.7-1ubuntu0.1" \
   "libxml2-dev=2.9.14+dfsg-1.3ubuntu3.10" \
   "libgit2-1.7=1.7.2+ds-1ubuntu3.3" \
