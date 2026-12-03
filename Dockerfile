@@ -1,6 +1,6 @@
 #checkov:skip=CKV_DOCKER_2: HEALTHCHECK not required - Health checks are implemented downstream of this image
 
-FROM docker.io/library/ubuntu:24.04@sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b
+FROM docker.io/library/ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391
 
 LABEL org.opencontainers.image.vendor="Ministry of Justice" \
       org.opencontainers.image.authors="Analytical Platform (analytical-platform@digital.justice.gov.uk)" \
@@ -305,7 +305,7 @@ apt-get install --yes \
   "libfontconfig1-dev=2.15.0-1.1ubuntu2" \
   "libfreetype-dev=2.13.2+dfsg-1ubuntu0.2" \
   "libglpk-dev=5.0-1build2" \
-  "libssl-dev=3.0.13-0ubuntu3.17" \
+  "libssl-dev=3.0.13-0ubuntu3.18" \
   "libx11-dev=2:1.8.7-1ubuntu0.1" \
   "libxml2-dev=2.9.14+dfsg-1.3ubuntu3.10" \
   "libgit2-1.7=1.7.2+ds-1ubuntu3.3" \
