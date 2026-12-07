@@ -144,24 +144,24 @@ ignore:
   # OpenSSL 3.5.10 not yet released (scheduled 2026-12-01). All rated Low by OpenSSL.
   # Remove once conda-forge/defaults ship openssl 3.5.10 — revisit 2026-12-08.
   - vulnerability: CVE-2026-88823
-    package: {name: openssl, version: 3.5.9}
+    package: { name: openssl, version: 3.5.9 }
   - vulnerability: CVE-2026-95691
-    package: {name: openssl, version: 3.5.9}
+    package: { name: openssl, version: 3.5.9 }
   - vulnerability: CVE-2026-95692
-    package: {name: openssl, version: 3.5.9}
+    package: { name: openssl, version: 3.5.9 }
   - vulnerability: CVE-2026-107496
-    package: {name: openssl, version: 3.5.9}
+    package: { name: openssl, version: 3.5.9 }
   # openssl 3.5.10 not yet packaged for conda (as of 2026-11-23) - remove once available
   - vulnerability: CVE-2026-124709
-    package: {name: openssl, location: "/opt/conda/**"}
+    package: { name: openssl, location: "/opt/conda/**" }
   - vulnerability: CVE-2026-107494
-    package: {name: openssl, location: "/opt/conda/**"}
+    package: { name: openssl, location: "/opt/conda/**" }
   - vulnerability: CVE-2026-121482
-    package: {name: openssl, location: "/opt/conda/**"}
+    package: { name: openssl, location: "/opt/conda/**" }
   - vulnerability: CVE-2026-84786
-    package: {name: openssl, location: "/opt/conda/**"}
+    package: { name: openssl, location: "/opt/conda/**" }
   - vulnerability: CVE-2026-107493
-    package: {name: openssl, location: "/opt/conda/**"}
+    package: { name: openssl, location: "/opt/conda/**" }
   - vulnerability: CVE-2026-119170
     package:
       name: python
@@ -177,58 +177,76 @@ ignore:
   # requires tar ^7.5.22; most fixes are only in tar >= 8.0.0 (GHSA-7c32-79xj-j3jp needs 8.0.2).
   # No npm release ships tar 8 yet. Remove once one does and the nodejs pin is bumped.
   - vulnerability: GHSA-mpg7-vg3p-wc3m
-    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-jmj2-9c5q-vw73
-    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-4pf9-5fpx-xmr6
-    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-gvrf-jx37-rjv5
-    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-hqgx-p3r3-2cfg
-    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-3wwj-8j6r-q339
-    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-6wwr-g865-f46r
-    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-mhqm-9wj8-w7r4
-    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-ph3c-p786-j4rp
-    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
     reason: "npm bundled tar 7.5.22; fixed in 7.5.24, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-rgjp-p5j7-w36x
-    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-72fp-85cc-g945
-    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-7c32-79xj-j3jp
-    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
     reason: "npm bundled tar 7.5.22; fixed in 8.0.2, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-wpwg-r92p-fjjh
-    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-qv2w-fc3h-pm27
-    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-9hmx-4f52-v64x
-    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-98v3-7xjr-fg83
-    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-xm6h-2993-3ch9
-    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-ffhw-4r4q-5cwv
-    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   # tar <8.0.0 bundled inside npm (via NodeSource nodejs). No npm release ships tar 8 yet
   # (latest npm 11.21.3 / 12.2.3 bundle tar 7.5.22), and tar 8 has breaking API changes,
