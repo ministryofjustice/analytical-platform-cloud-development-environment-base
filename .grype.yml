@@ -41,13 +41,7 @@ ignore:
   # upstream rebuild with a patched Go toolchain/dependency.
   - vulnerability: GO-2026-5026
     reason: "stdlib fixed in 1.25.13; aws-sso-cli 2.3.2 predates this fix. exp:2026-11-01"
-  - vulnerability: CVE-2026-46600
-    reason: "stdlib fixed in 1.26.6; aws-sso-cli 2.3.2 predates this fix. exp:2026-11-01"
-  - vulnerability: GO-2026-5942
-    reason: "stdlib fixed in 1.26.6; aws-sso-cli 2.3.2 predates this fix. exp:2026-11-01"
   - vulnerability: CVE-2026-33818
-    reason: "stdlib fixed in 1.25.13; aws-sso-cli 2.3.2 predates this fix. exp:2026-11-01"
-  - vulnerability: CVE-2026-56853
     reason: "stdlib fixed in 1.25.13; aws-sso-cli 2.3.2 predates this fix. exp:2026-11-01"
   - vulnerability: CVE-2026-56859
     reason: "stdlib fixed in 1.25.13; aws-sso-cli 2.3.2 predates this fix. exp:2026-11-01"
@@ -56,8 +50,6 @@ ignore:
   - vulnerability: GO-2026-5972
     reason: "stdlib fixed in 1.25.13; aws-sso-cli 2.3.2 predates this fix. exp:2026-11-01"
   - vulnerability: GO-2026-6088
-    reason: "stdlib fixed in 1.25.13; aws-sso-cli 2.3.2 predates this fix. exp:2026-11-01"
-  - vulnerability: GO-2026-6089
     reason: "stdlib fixed in 1.25.13; aws-sso-cli 2.3.2 predates this fix. exp:2026-11-01"
   - vulnerability: GO-2026-6090
     reason: "stdlib fixed in 1.25.13; aws-sso-cli 2.3.2 predates this fix. exp:2026-11-01"
@@ -90,26 +82,10 @@ ignore:
     reason: "stdlib fixed in 1.26.9; aws-sso-cli 2.3.2 and gh 2.102.0 predate this fix. exp:2026-11-01"
   - vulnerability: GO-2026-6608
     reason: "stdlib fixed in 1.26.9; aws-sso-cli 2.3.2 and gh 2.102.0 predate this fix. exp:2026-11-01"
-  - vulnerability: GO-2026-6609
-    reason: "stdlib fixed in 1.26.9; aws-sso-cli 2.3.2 and gh 2.102.0 predate this fix. exp:2026-11-01"
   - vulnerability: GO-2026-6613
     reason: "stdlib fixed in 1.26.9; aws-sso-cli 2.3.2 and gh 2.102.0 predate this fix. exp:2026-11-01"
   - vulnerability: GO-2026-6617
     reason: "stdlib fixed in 1.26.9 / x/net fixed in 0.60.0; aws-sso-cli 2.3.2 and gh 2.102.0 predate this fix. exp:2026-11-01"
-  # Python runtimes bundled by AWS CLI (2.37.8) and Miniconda (26.7.1-1); both tracks
-  # are already pinned to the latest available release of this repo.
-  - vulnerability: CVE-2026-11940
-    reason: "Python 3.14.6 bundled in AWS CLI 2.37.8; requires upstream AWS CLI rebuild with fixed Python version. exp:2026-11-01"
-  - vulnerability: CVE-2026-11972
-    reason: "Python 3.14.6 bundled in AWS CLI 2.37.8; requires upstream AWS CLI rebuild with fixed Python version. exp:2026-11-01"
-  - vulnerability: CVE-2026-15308
-    reason: "Python 3.14.6 bundled in AWS CLI 2.37.8; requires upstream AWS CLI rebuild with fixed Python version. exp:2026-11-01"
-  - vulnerability: CVE-2026-82049
-    reason: "Python 3.12.14 bundled by Miniconda 26.7.1-1; fixed in 3.12.15, not yet in conda-forge. exp:2026-11-01"
-  - vulnerability: CVE-2026-19445
-    reason: "Python 3.12.14 bundled by Miniconda 26.7.1-1 and 3.14.6 bundled in AWS CLI 2.37.8; both are latest available releases of this repo and grype's reported fix (3.10.22) is an older branch not reflected in either bundled runtime. exp:2026-11-01"
-  - vulnerability: CVE-2026-19553
-    reason: "Python 3.12.14 bundled by Miniconda 26.7.1-1 and 3.14.6 bundled in AWS CLI 2.37.8; both are latest available releases of this repo and grype's reported fix (3.10.22) is an older branch not reflected in either bundled runtime. exp:2026-11-01"
   - vulnerability: GHSA-vxq7-64xx-v4gw
     reason: "urllib3 2.7.0 bundled via Miniconda; fixed in 2.8.0, not yet in conda-forge. exp:2026-11-01"
   - vulnerability: GHSA-8988-9cw3-xx77
@@ -135,8 +111,6 @@ ignore:
   - vulnerability: CVE-2026-78659
     reason: "stdlib fixed in 1.26.9; aws-sso-cli 2.3.2 and gh 2.102.0 predate this fix. exp:2026-11-01"
   - vulnerability: CVE-2026-78660
-    reason: "stdlib fixed in 1.26.9; aws-sso-cli 2.3.2 and gh 2.102.0 predate this fix. exp:2026-11-01"
-  - vulnerability: CVE-2026-78667
     reason: "stdlib fixed in 1.26.9; aws-sso-cli 2.3.2 and gh 2.102.0 predate this fix. exp:2026-11-01"
   - vulnerability: CVE-2026-78669
     reason: "stdlib fixed in 1.26.9; aws-sso-cli 2.3.2 and gh 2.102.0 predate this fix. exp:2026-11-01"
@@ -167,36 +141,27 @@ ignore:
       name: undici
       location: "/usr/lib/node_modules/npm/node_modules/undici/**"
     reason: "npm bundled undici 6.28.0; fixed in 6.29.1, not yet shipped in an npm release (npm/cli#10163). exp:2026-11-15"
-  # CVE-2026-115557: Python ssl denylist for compromised eMudhra intermediate CA keys
-  # Miniconda bundles Python 3.12.15; fixed in 3.12.16
-  - vulnerability: CVE-2026-115557
-    package:
-      location: "/opt/conda/**"
-  # AWS CLI bundles Python 3.14.8 (as of 2.39.2); fixed in 3.14.10
-  - vulnerability: CVE-2026-115557
-    package:
-      location: "/usr/local/aws-cli/**"
   # OpenSSL 3.5.10 not yet released (scheduled 2026-12-01). All rated Low by OpenSSL.
   # Remove once conda-forge/defaults ship openssl 3.5.10 — revisit 2026-12-08.
   - vulnerability: CVE-2026-88823
-    package: { name: openssl, version: 3.5.9 }
+    package: {name: openssl, version: 3.5.9}
   - vulnerability: CVE-2026-95691
-    package: { name: openssl, version: 3.5.9 }
+    package: {name: openssl, version: 3.5.9}
   - vulnerability: CVE-2026-95692
-    package: { name: openssl, version: 3.5.9 }
+    package: {name: openssl, version: 3.5.9}
   - vulnerability: CVE-2026-107496
-    package: { name: openssl, version: 3.5.9 }
+    package: {name: openssl, version: 3.5.9}
   # openssl 3.5.10 not yet packaged for conda (as of 2026-11-23) - remove once available
   - vulnerability: CVE-2026-124709
-    package: { name: openssl, location: "/opt/conda/**" }
+    package: {name: openssl, location: "/opt/conda/**"}
   - vulnerability: CVE-2026-107494
-    package: { name: openssl, location: "/opt/conda/**" }
+    package: {name: openssl, location: "/opt/conda/**"}
   - vulnerability: CVE-2026-121482
-    package: { name: openssl, location: "/opt/conda/**" }
+    package: {name: openssl, location: "/opt/conda/**"}
   - vulnerability: CVE-2026-84786
-    package: { name: openssl, location: "/opt/conda/**" }
+    package: {name: openssl, location: "/opt/conda/**"}
   - vulnerability: CVE-2026-107493
-    package: { name: openssl, location: "/opt/conda/**" }
+    package: {name: openssl, location: "/opt/conda/**"}
   - vulnerability: CVE-2026-119170
     package:
       name: python
@@ -204,9 +169,7 @@ ignore:
       type: binary
       location: "/usr/local/aws-cli/**"
     reason: >-
-      Python 3.14.10 bundled with AWS CLI v2 2.42.4 (latest release). It only
-      applies to OpenSSL in FIPS mode, which this image doesn't use. Remove
-      when AWS CLI ships Python >= 3.14.11.
+      Python 3.14.10 bundled with AWS CLI v2 2.42.4 (latest release). It only applies to OpenSSL in FIPS mode, which this image doesn't use. Remove when AWS CLI ships Python >= 3.14.11.
   # tar 7.5.22 (fixed in 8.0.0) - High
   - vulnerability: GHSA-25mm-r35j-6hgm
     reason: "Bundled in Actions Runner externals/node24 npm - not user-installable"
@@ -214,74 +177,64 @@ ignore:
   # requires tar ^7.5.22; most fixes are only in tar >= 8.0.0 (GHSA-7c32-79xj-j3jp needs 8.0.2).
   # No npm release ships tar 8 yet. Remove once one does and the nodejs pin is bumped.
   - vulnerability: GHSA-mpg7-vg3p-wc3m
-    package:
-      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-jmj2-9c5q-vw73
-    package:
-      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-4pf9-5fpx-xmr6
-    package:
-      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-gvrf-jx37-rjv5
-    package:
-      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-hqgx-p3r3-2cfg
-    package:
-      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-3wwj-8j6r-q339
-    package:
-      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-6wwr-g865-f46r
-    package:
-      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-mhqm-9wj8-w7r4
-    package:
-      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-ph3c-p786-j4rp
-    package:
-      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
     reason: "npm bundled tar 7.5.22; fixed in 7.5.24, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-rgjp-p5j7-w36x
-    package:
-      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-72fp-85cc-g945
-    package:
-      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-7c32-79xj-j3jp
-    package:
-      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
     reason: "npm bundled tar 7.5.22; fixed in 8.0.2, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-wpwg-r92p-fjjh
-    package:
-      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-qv2w-fc3h-pm27
-    package:
-      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-9hmx-4f52-v64x
-    package:
-      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-98v3-7xjr-fg83
-    package:
-      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-xm6h-2993-3ch9
-    package:
-      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   - vulnerability: GHSA-ffhw-4r4q-5cwv
-    package:
-      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    package: {name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**"}
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
+  # tar <8.0.0 bundled inside npm (via NodeSource nodejs). No npm release ships tar 8 yet
+  # (latest npm 11.21.3 / 12.2.3 bundle tar 7.5.22), and tar 8 has breaking API changes,
+  # so it cannot be swapped in. DoS-only (CWE-770); revisit when npm bumps tar to 8.x.
+  - vulnerability: GHSA-9239-v992-p74f
+    package:
+      name: tar
+      type: npm
+      location: "/usr/lib/node_modules/npm/node_modules/tar/**"
