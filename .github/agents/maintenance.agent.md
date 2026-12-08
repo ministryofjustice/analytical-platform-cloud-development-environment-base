@@ -390,7 +390,7 @@ Update `test/container-structure-test.yml` to match any changed versions.
 | `GIT_LFS_VERSION`             | git-lfs              | `git-lfs/X.Y.Z`                                                                          |
 | `GITHUB_CLI_VERSION`          | gh                   | `gh version X.Y.Z`                                                                       |
 | `GITHUB_COPILOT_CLI_VERSION`  | copilot              | `GitHub Copilot CLI X.Y.Z`                                                               |
-| `SEMVER_VERSION`              | semver (conda)       | `X.Y.Z` from `importlib.metadata.version('semver')`                                       |
+| `SEMVER_VERSION`              | SemVer (conda)       | `X.Y.Z` from `importlib.metadata.version('semver')`                                      |
 
 File existence tests that encode versions:
 

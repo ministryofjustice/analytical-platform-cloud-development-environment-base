@@ -101,7 +101,11 @@ commandTests:
 
   - name: "semver (conda)"
     command: "python"
-    args: ["-c", "import importlib.metadata; print(importlib.metadata.version('semver'))"]
+    args:
+      [
+        "-c",
+        "import importlib.metadata; print(importlib.metadata.version('semver'))",
+      ]
     expectedOutput: ["3.2.1"]
 
   - name: "ollama"
