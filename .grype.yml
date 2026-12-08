@@ -248,6 +248,14 @@ ignore:
     package:
       { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
     reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
+  - vulnerability: GHSA-343g-5v7x-x325
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
+  - vulnerability: GHSA-5qxq-cgm8-6j7r
+    package:
+      { name: tar, location: "/usr/lib/node_modules/npm/node_modules/tar/**" }
+    reason: "npm bundled tar 7.5.22; fixed in 8.0.0, not yet shipped in an npm release. exp:2026-12-17"
   # tar <8.0.0 bundled inside npm (via NodeSource nodejs). No npm release ships tar 8 yet
   # (latest npm 11.21.3 / 12.2.3 bundle tar 7.5.22), and tar 8 has breaking API changes,
   # so it cannot be swapped in. DoS-only (CWE-770); revisit when npm bumps tar to 8.x.
