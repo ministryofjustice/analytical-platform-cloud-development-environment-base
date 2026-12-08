@@ -103,7 +103,7 @@ apt-get install --yes \
   "vim=2:9.1.0016-1ubuntu7.20" \
   "unixodbc=2.3.12-1ubuntu0.24.04.1" \
   "unzip=6.0-28ubuntu4.1" \
-  "zstd=1.5.5+dfsg2-2build1.1"
+  "zstd=1.5.5+dfsg2-2ubuntu0.1"
 
 apt-get clean --yes
 
