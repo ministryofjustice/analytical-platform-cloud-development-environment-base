@@ -39,7 +39,7 @@ This table is the authoritative list of what this agent knows how to maintain. T
 | `DOTNET_SDK_VERSION`, `DOTNET_SDK_SHA512`                                                                                                                                                                            | .NET release metadata                          | 5    |
 | `AWS_CLI_VERSION`, `AWS_SSO_CLI_VERSION`, `CLOUD_PLATFORM_CLI_VERSION`, `HELM_VERSION`, `OLLAMA_VERSION`, `NBSTRIPOUT_VERSION`, `UV_VERSION`, `GIT_LFS_VERSION`, `GIT_LFS_VERSION_SHA`, `GITHUB_COPILOT_CLI_VERSION` | GitHub releases/tags                           | 6    |
 | `MINICONDA_VERSION`, `MINICONDA_SHA256`                                                                                                                                                                              | repo.anaconda.com                              | 7    |
-| `CERTIFI_VERSION`, `BROTLICFFI_VERSION`, `MSGPACK_VERSION`                                                                                                                                                           | PyPI (Miniconda security patches)              | 7    |
+| `CERTIFI_VERSION`, `BROTLICFFI_VERSION`, `MSGPACK_VERSION`, `SEMVER_VERSION`                                                                                                                                         | PyPI (Miniconda security patches)              | 7    |
 | `KUBECTL_VERSION`                                                                                                                                                                                                    | dl.k8s.io stable-<minor>                       | 8    |
 
 `ENV` variables that are configuration, not software versions, are intentionally not tracked: `ANALYTICAL_PLATFORM_DIRECTORY`, `AWS_SSO_FILE_PASSWORD`, `CONTAINER_*`, `DEBIAN_FRONTEND`, `DOTNET_ROOT`, `LANG`, `LANGUAGE`, `LC_ALL`, `LD_LIBRARY_PATH`, `NVIDIA_DISABLE_REQUIRE`, `NVIDIA_DRIVER_CAPABILITIES`, `NVIDIA_VISIBLE_DEVICES`, `PATH`, `PIP_BREAK_SYSTEM_PACKAGES`.
@@ -56,7 +56,7 @@ TRACKED_ENV+=" AWS_CLI_VERSION AWS_SSO_CLI_VERSION BROTLICFFI_VERSION CERTIFI_VE
 TRACKED_ENV+=" CUDA_VERSION DOTNET_ICU_PACKAGE DOTNET_ICU_VERSION DOTNET_SDK_SHA512 DOTNET_SDK_VERSION GIT_LFS_VERSION"
 TRACKED_ENV+=" GIT_LFS_VERSION_SHA GITHUB_CLI_VERSION GITHUB_COPILOT_CLI_VERSION HELM_VERSION KUBECTL_VERSION MICROSOFT_SQL_ODBC_VERSION"
 TRACKED_ENV+=" MICROSOFT_SQL_TOOLS_VERSION MINICONDA_SHA256 MINICONDA_VERSION MSGPACK_VERSION NBSTRIPOUT_VERSION NODE_LTS_VERSION"
-TRACKED_ENV+=" NVIDIA_CUDA_COMPAT_VERSION NVIDIA_CUDA_CUDART_VERSION OLLAMA_VERSION R_VERSION UV_VERSION"
+TRACKED_ENV+=" NVIDIA_CUDA_COMPAT_VERSION NVIDIA_CUDA_CUDART_VERSION OLLAMA_VERSION R_VERSION SEMVER_VERSION UV_VERSION"
 IGNORED_ENV="PIP_BREAK_SYSTEM_PACKAGES"
 
 echo "=== Versioned ENV variables not covered by this agent ==="
@@ -327,15 +327,15 @@ If the version has changed, also update `MINICONDA_SHA256`:
 curl -sL "https://repo.anaconda.com/miniconda/Miniconda3-py312_${NEW_VERSION}-Linux-x86_64.sh" | sha256sum
 ```
 
-The Dockerfile upgrades three packages bundled with Miniconda to fix advisories (`certifi`, `brotlicffi`, `msgpack`). Check the latest release of each on PyPI:
+The Dockerfile upgrades four packages bundled with Miniconda to fix advisories (`certifi`, `brotlicffi`, `msgpack`, `semver`). Check the latest release of each on PyPI:
 
 ```bash
-for PKG in certifi brotlicffi msgpack; do
+for PKG in certifi brotlicffi msgpack semver; do
   printf '%s %s\n' "$PKG" "$(curl -fsSL "https://pypi.org/pypi/${PKG}/json" | jq -r '.info.version')"
 done
 ```
 
-Update `CERTIFI_VERSION`, `BROTLICFFI_VERSION`, and `MSGPACK_VERSION` to those versions. Do not remove the patch block or any of these pins, even if the new Miniconda appears to bundle a fixed version; flag that in the PR for a human to decide.
+Update `CERTIFI_VERSION`, `BROTLICFFI_VERSION`, `MSGPACK_VERSION`, and `SEMVER_VERSION` to those versions. Do not remove the patch block or any of these pins, even if the new Miniconda appears to bundle a fixed version; flag that in the PR for a human to decide.
 
 ### Step 8: Check kubectl Version
 
@@ -390,6 +390,7 @@ Update `test/container-structure-test.yml` to match any changed versions.
 | `GIT_LFS_VERSION`             | git-lfs              | `git-lfs/X.Y.Z`                                                                          |
 | `GITHUB_CLI_VERSION`          | gh                   | `gh version X.Y.Z`                                                                       |
 | `GITHUB_COPILOT_CLI_VERSION`  | copilot              | `GitHub Copilot CLI X.Y.Z`                                                               |
+| `SEMVER_VERSION`              | SemVer (conda)       | `X.Y.Z` from `importlib.metadata.version('semver')`                                      |
 
 File existence tests that encode versions:
 
