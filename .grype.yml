@@ -264,3 +264,37 @@ ignore:
       name: tar
       type: npm
       location: "/usr/lib/node_modules/npm/node_modules/tar/**"
+  # .NET 10.0.15 runtime/SDK findings; fixed in 10.0.16. Remove once DOTNET_SDK_VERSION
+  # is bumped to an SDK that ships 10.0.16.
+  - vulnerability: GHSA-jhxf-6qff-p2jg
+    package:
+      location: "/usr/lib/dotnet/**"
+    reason: "Bundled in .NET SDK 10.0.404 (runtime 10.0.15); fixed in 10.0.16. exp:2026-12-25"
+  - vulnerability: GHSA-rqwp-67g9-2w53
+    package:
+      location: "/usr/lib/dotnet/**"
+    reason: "Bundled in .NET SDK 10.0.404 (runtime 10.0.15); fixed in 10.0.16. exp:2026-12-25"
+  - vulnerability: GHSA-mr7c-36pq-2g89
+    package:
+      location: "/usr/lib/dotnet/**"
+    reason: "Bundled in .NET SDK 10.0.404 (runtime 10.0.15); fixed in 10.0.16. exp:2026-12-25"
+  - vulnerability: GHSA-c35g-x539-955v
+    package:
+      location: "/usr/lib/dotnet/**"
+    reason: "Bundled in .NET SDK 10.0.404 (runtime 10.0.15); fixed in 10.0.16. exp:2026-12-25"
+  - vulnerability: GHSA-v6gj-8rrw-2vg5
+    package:
+      location: "/usr/lib/dotnet/**"
+    reason: "Bundled in .NET SDK 10.0.404 (runtime 10.0.15); fixed in 10.0.16. exp:2026-12-25"
+  - vulnerability: GHSA-fq9x-gv3c-8fxr
+    package:
+      location: "/usr/lib/dotnet/**"
+    reason: "Bundled in .NET SDK 10.0.404 (runtime 10.0.15); fixed in 10.0.16. exp:2026-12-25"
+  - vulnerability: GHSA-qq45-j3hf-6c4j
+    package:
+      location: "/usr/lib/dotnet/**"
+    reason: "Bundled in .NET SDK 10.0.404 (runtime 10.0.15); fixed in 10.0.16. exp:2026-12-25"
+  - vulnerability: GHSA-h75v-rcgg-854x
+    package:
+      location: "/usr/lib/dotnet/**"
+    reason: "Bundled in .NET SDK 10.0.404 (runtime 10.0.15); fixed in 10.0.16. exp:2026-12-25"
