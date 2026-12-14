@@ -171,7 +171,7 @@ commandTests:
   - name: "gh"
     command: "gh"
     args: ["--version"]
-    expectedOutput: ["gh version 2.106.1"]
+    expectedOutput: ["gh version 2.107.0"]
 
   - name: "copilot"
     command: "copilot"
