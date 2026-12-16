@@ -59,16 +59,6 @@ ignore:
   #
   # Criticals: scoped per binary so any new occurrence elsewhere still fails the scan,
   # and given a shorter expiry to force an early re-check for patched upstream releases.
-  - vulnerability: GO-2026-6612
-    package:
-      type: go-module
-      location: "/usr/local/bin/aws-sso"
-    reason: "CRITICAL. stdlib fixed in 1.26.9; aws-sso-cli 2.3.2 (go1.26.4) is latest upstream and predates this fix. exp:2026-10-26"
-  - vulnerability: GO-2026-6612
-    package:
-      type: go-module
-      location: "/usr/bin/gh"
-    reason: "CRITICAL. stdlib fixed in 1.26.9 / x/net fixed in 0.60.0; gh 2.102.0 (go1.27.1, x/net v0.58.0) is latest upstream and predates this fix. exp:2026-10-26"
   # Highs
   - vulnerability: GO-2026-6603
     reason: "stdlib fixed in 1.26.9 / x/net fixed in 0.60.0; aws-sso-cli 2.3.2 and gh 2.102.0 predate this fix. exp:2026-11-01"
@@ -86,6 +76,16 @@ ignore:
     reason: "stdlib fixed in 1.26.9; aws-sso-cli 2.3.2 and gh 2.102.0 predate this fix. exp:2026-11-01"
   - vulnerability: GO-2026-6617
     reason: "stdlib fixed in 1.26.9 / x/net fixed in 0.60.0; aws-sso-cli 2.3.2 and gh 2.102.0 predate this fix. exp:2026-11-01"
+  # Go stdlib (fixed in 1.26.12 / 1.27.5) and golang.org/x/net (fixed in 0.64.0) round
+  # affecting aws-sso-cli, gh and helm binaries; fixes require upstream rebuilds.
+  - vulnerability: GO-2026-7051
+    reason: "stdlib fixed in 1.26.12 / x/net fixed in 0.64.0; bundled in aws-sso-cli, gh and helm. exp:2027-01-15"
+  - vulnerability: GO-2026-7052
+    reason: "stdlib fixed in 1.26.12; bundled in aws-sso-cli and helm. exp:2027-01-15"
+  - vulnerability: GO-2026-7037
+    reason: "stdlib fixed in 1.26.12; bundled in aws-sso-cli and helm. exp:2027-01-15"
+  - vulnerability: GO-2026-7038
+    reason: "stdlib fixed in 1.27.5; bundled in helm. exp:2027-01-15"
   - vulnerability: GHSA-vxq7-64xx-v4gw
     reason: "urllib3 2.7.0 bundled via Miniconda; fixed in 2.8.0, not yet in conda-forge. exp:2026-11-01"
   - vulnerability: GHSA-8988-9cw3-xx77
@@ -98,16 +98,6 @@ ignore:
     reason: "npm bundled undici 6.27.0; fixed in 6.28.1. exp:2026-11-01"
   # Go stdlib 1.26.9 round: CVE aliases. Grype matches stdlib via NVD CPE,
   # so these surface as CVEs rather than the GO-2026-66xx IDs above.
-  - vulnerability: CVE-2026-78663
-    package:
-      type: go-module
-      location: "/usr/local/bin/aws-sso"
-    reason: "CRITICAL. stdlib fixed in 1.26.9; aws-sso-cli 2.3.2 (go1.26.4) is latest upstream and predates this fix. exp:2026-10-26"
-  - vulnerability: CVE-2026-78663
-    package:
-      type: go-module
-      location: "/usr/bin/gh"
-    reason: "CRITICAL. stdlib fixed in 1.26.9; gh 2.102.0 (go1.27.1) is latest upstream and predates this fix. exp:2026-10-26"
   - vulnerability: CVE-2026-78659
     reason: "stdlib fixed in 1.26.9; aws-sso-cli 2.3.2 and gh 2.102.0 predate this fix. exp:2026-11-01"
   - vulnerability: CVE-2026-78660
