@@ -98,9 +98,9 @@ apt-get install --yes \
   "libcurl3t64-gnutls=8.5.0-2ubuntu10.16" \
   "libcurl4-openssl-dev=8.5.0-2ubuntu10.16" \
   "libpcre2-8-0=10.42-4ubuntu2.2" \
-  "python3.12=3.12.3-1ubuntu0.18" \
+  "python3.12=3.12.3-1ubuntu0.19" \
   "python3-pip=24.0+dfsg-1ubuntu1.3" \
-  "vim=2:9.1.0016-1ubuntu7.20" \
+  "vim=2:9.1.0016-1ubuntu7.22" \
   "unixodbc=2.3.12-1ubuntu0.24.04.1" \
   "unzip=6.0-28ubuntu4.1" \
   "zstd=1.5.5+dfsg2-2ubuntu0.1"
