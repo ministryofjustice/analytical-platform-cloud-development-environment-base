@@ -28,7 +28,7 @@ ENV ANALYTICAL_PLATFORM_DIRECTORY="/opt/analytical-platform" \
     DOTNET_SDK_VERSION="10.0.404" \
     GIT_LFS_VERSION="3.8.1" \
     GIT_LFS_VERSION_SHA="e72cf723a4a660438862282e8aecf3885fc8123e88bfcad534cf6b941a354b75" \
-    GITHUB_CLI_VERSION="2.107.0" \
+    GITHUB_CLI_VERSION="2.108.0" \
     GITHUB_COPILOT_CLI_VERSION="1.0.122" \
     HELM_VERSION="4.3.3" \
     KUBECTL_VERSION="1.35.11" \
@@ -51,7 +51,7 @@ ENV ANALYTICAL_PLATFORM_DIRECTORY="/opt/analytical-platform" \
     OLLAMA_VERSION="0.40.21" \
     PATH="/usr/local/nvidia/bin:/usr/local/cuda/bin:/opt/conda/bin:/home/analyticalplatform/.local/bin:/opt/mssql-tools18/bin:${PATH}" \
     PIP_BREAK_SYSTEM_PACKAGES="1" \
-    R_VERSION="4.6.2-2.2404.0" \
+    R_VERSION="4.6.2-3.2404.0" \
     SEMVER_VERSION="3.2.1" \
     UV_VERSION="0.13.13"
 
