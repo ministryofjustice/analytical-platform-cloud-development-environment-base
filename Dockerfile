@@ -98,6 +98,8 @@ apt-get install --yes \
   "libcurl3t64-gnutls=8.5.0-2ubuntu10.17" \
   "libcurl4-openssl-dev=8.5.0-2ubuntu10.17" \
   "libpcre2-8-0=10.42-4ubuntu2.2" \
+  "login=1:4.13+dfsg1-4ubuntu3.4" \
+  "passwd=1:4.13+dfsg1-4ubuntu3.4" \
   "python3.12=3.12.3-1ubuntu0.19" \
   "python3-pip=24.0+dfsg-1ubuntu1.3" \
   "vim=2:9.1.0016-1ubuntu7.22" \
