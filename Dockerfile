@@ -82,7 +82,7 @@ apt-get update --yes
 apt-get install --yes \
   "apt-transport-https=2.8.4ubuntu0.1" \
   "ca-certificates=20261130ubuntu0.24.04.1" \
-  "curl=8.5.0-2ubuntu10.16" \
+  "curl=8.5.0-2ubuntu10.17" \
   "git=1:2.43.0-1ubuntu7.5" \
   "ffmpeg=7:6.1.1-3ubuntu5" \
   "gzip=1.12-1ubuntu3.2" \
@@ -94,9 +94,9 @@ apt-get install --yes \
   "libc-devtools=2.39-0ubuntu8.13" \
   "libc6=2.39-0ubuntu8.13" \
   "libc6-dev=2.39-0ubuntu8.13" \
-  "libcurl4t64=8.5.0-2ubuntu10.16" \
-  "libcurl3t64-gnutls=8.5.0-2ubuntu10.16" \
-  "libcurl4-openssl-dev=8.5.0-2ubuntu10.16" \
+  "libcurl4t64=8.5.0-2ubuntu10.17" \
+  "libcurl3t64-gnutls=8.5.0-2ubuntu10.17" \
+  "libcurl4-openssl-dev=8.5.0-2ubuntu10.17" \
   "libpcre2-8-0=10.42-4ubuntu2.2" \
   "python3.12=3.12.3-1ubuntu0.19" \
   "python3-pip=24.0+dfsg-1ubuntu1.3" \
@@ -301,7 +301,7 @@ apt-get install --yes \
   "r-base-core=${R_VERSION}" \
   "r-recommended=${R_VERSION}" \
   "cmake=3.28.3-1build7" \
-  "libcurl4-openssl-dev=8.5.0-2ubuntu10.16" \
+  "libcurl4-openssl-dev=8.5.0-2ubuntu10.17" \
   "libfontconfig1-dev=2.15.0-1.1ubuntu2" \
   "libfreetype-dev=2.13.2+dfsg-1ubuntu0.2" \
   "libglpk-dev=5.0-1build2" \
