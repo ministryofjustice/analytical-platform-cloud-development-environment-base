@@ -1,6 +1,6 @@
 #checkov:skip=CKV_DOCKER_2: HEALTHCHECK not required - Health checks are implemented downstream of this image
 
-FROM docker.io/library/ubuntu:24.04@sha256:b70dd3c4c01054b2d52f59986b17a9b070612a0a8eee1bc8a8dde885bd120e18
+FROM docker.io/library/ubuntu:24.04@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09
 
 LABEL org.opencontainers.image.vendor="Ministry of Justice" \
       org.opencontainers.image.authors="Analytical Platform (analytical-platform@digital.justice.gov.uk)" \
@@ -86,7 +86,7 @@ apt-get install --yes \
   "git=1:2.43.0-1ubuntu7.5" \
   "ffmpeg=7:6.1.1-3ubuntu5" \
   "gzip=1.12-1ubuntu3.2" \
-  "jq=1.7.1-3ubuntu0.24.04.3" \
+  "jq=1.7.1-3ubuntu0.24.04.4" \
   "mandoc=1.14.6-1" \
   "less=590-2ubuntu2.1" \
   "libc-bin=2.39-0ubuntu8.13" \
