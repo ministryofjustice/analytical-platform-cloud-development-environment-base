@@ -89,11 +89,11 @@ apt-get install --yes \
   "jq=1.7.1-3ubuntu0.24.04.4" \
   "mandoc=1.14.6-1" \
   "less=590-2ubuntu2.1" \
-  "libc-bin=2.39-0ubuntu8.13" \
-  "libc-dev-bin=2.39-0ubuntu8.13" \
-  "libc-devtools=2.39-0ubuntu8.13" \
-  "libc6=2.39-0ubuntu8.13" \
-  "libc6-dev=2.39-0ubuntu8.13" \
+  "libc-bin=2.39-0ubuntu8.14" \
+  "libc-dev-bin=2.39-0ubuntu8.14" \
+  "libc-devtools=2.39-0ubuntu8.14" \
+  "libc6=2.39-0ubuntu8.14" \
+  "libc6-dev=2.39-0ubuntu8.14" \
   "libcurl4t64=8.5.0-2ubuntu10.17" \
   "libcurl3t64-gnutls=8.5.0-2ubuntu10.17" \
   "libcurl4-openssl-dev=8.5.0-2ubuntu10.17" \
