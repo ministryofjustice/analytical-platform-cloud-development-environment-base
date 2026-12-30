@@ -82,7 +82,7 @@ apt-get update --yes
 apt-get install --yes \
   "apt-transport-https=2.8.4ubuntu0.1" \
   "ca-certificates=20261130ubuntu0.24.04.1" \
-  "curl=8.5.0-2ubuntu10.17" \
+  "curl=8.5.0-2ubuntu10.18" \
   "git=1:2.43.0-1ubuntu7.5" \
   "ffmpeg=7:6.1.1-3ubuntu5" \
   "gzip=1.12-1ubuntu3.2" \
@@ -94,9 +94,9 @@ apt-get install --yes \
   "libc-devtools=2.39-0ubuntu8.14" \
   "libc6=2.39-0ubuntu8.14" \
   "libc6-dev=2.39-0ubuntu8.14" \
-  "libcurl4t64=8.5.0-2ubuntu10.17" \
-  "libcurl3t64-gnutls=8.5.0-2ubuntu10.17" \
-  "libcurl4-openssl-dev=8.5.0-2ubuntu10.17" \
+  "libcurl4t64=8.5.0-2ubuntu10.18" \
+  "libcurl3t64-gnutls=8.5.0-2ubuntu10.18" \
+  "libcurl4-openssl-dev=8.5.0-2ubuntu10.18" \
   "libpcre2-8-0=10.42-4ubuntu2.2" \
   "login=1:4.13+dfsg1-4ubuntu3.4" \
   "passwd=1:4.13+dfsg1-4ubuntu3.4" \
@@ -303,7 +303,7 @@ apt-get install --yes \
   "r-base-core=${R_VERSION}" \
   "r-recommended=${R_VERSION}" \
   "cmake=3.28.3-1build7" \
-  "libcurl4-openssl-dev=8.5.0-2ubuntu10.17" \
+  "libcurl4-openssl-dev=8.5.0-2ubuntu10.18" \
   "libfontconfig1-dev=2.15.0-1.1ubuntu2" \
   "libfreetype-dev=2.13.2+dfsg-1ubuntu0.2" \
   "libglpk-dev=5.0-1build2" \
@@ -312,8 +312,8 @@ apt-get install --yes \
   "libxml2-dev=2.9.14+dfsg-1.3ubuntu3.10" \
   "libgit2-1.7=1.7.2+ds-1ubuntu3.3" \
   "libgit2-dev=1.7.2+ds-1ubuntu3.3" \
-  "libexpat1=2.6.1-2ubuntu0.9" \
-  "libexpat1-dev=2.6.1-2ubuntu0.9" \
+  "libexpat1=2.6.1-2ubuntu0.10" \
+  "libexpat1-dev=2.6.1-2ubuntu0.10" \
   "pandoc=3.1.3+ds-2"
 
 apt-get clean --yes
