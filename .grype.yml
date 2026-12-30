@@ -129,6 +129,15 @@ ignore:
     package: { name: openssl, location: "/opt/conda/**" }
   - vulnerability: CVE-2026-107493
     package: { name: openssl, location: "/opt/conda/**" }
+  - vulnerability: CVE-2026-120664
+    package:
+      name: openssl
+      version: 3.5.9
+      type: binary
+      location: "/opt/conda/bin/openssl"
+    reason: >-
+      Miniconda bundles OpenSSL 3.5.9. The fix is scheduled for OpenSSL 3.5.11 on
+      26 January 2027 and is not yet available from Conda. Remove once patched. exp:2027-01-29
   - vulnerability: CVE-2026-119170
     package:
       name: python
